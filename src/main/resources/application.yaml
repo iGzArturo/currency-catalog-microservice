@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: consul
+
+    server:
+  port: 8080
+  servlet:
+    context-path: /api/v1/reference-data/currency-catalog
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/currency_catalog
+      database: currency_catalog
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://your-issuer-uri
+logging:
+  level:
+    com.scotiabank.currencycatalog: DEBUG
+    org.springframework.data.mongodb: DEBUG
